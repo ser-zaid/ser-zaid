@@ -29,8 +29,10 @@ No magic. Just tools.
 ### /var/log/status
 
 <div align="left">
+  
+<img src="https://github-readme-stats.vercel.app/api?username=ser-zaid&show_icons=true&theme=tokyonight&hide_border=true&hide_title=true" height="130" />
 
-<img src="https://github-readme-stats.vercel.app/api?username=ser-zaid&show_icons=true&theme=graywhite&hide_border=true&hide_title=true" height="130" alt="Zaid's Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ser-zaid&layout=compact&theme=graywhite&hide_border=true&hide_title=true" height="130" alt="Zaid's Languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ser-zaid&layout=compact&theme=tokyonight&hide_border=true&hide_title=true" height="130" />
+
 
 </div>
